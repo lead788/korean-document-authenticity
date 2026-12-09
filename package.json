@@ -1,6 +1,6 @@
 {
   "name": "korean-document-authenticity",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "주민등록등본과 외국인등록증 이미지·PDF의 진위를 확인하는 Node.js 라이브러리 | Check whether a resident register copy or alien registration card image or PDF is authentic.",
   "keywords": [
     "korean",
