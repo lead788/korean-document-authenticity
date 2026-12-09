@@ -1,0 +1,52 @@
+{
+  "name": "korean-document-authenticity",
+  "version": "1.0.0",
+  "description": "주민등록등본과 외국인등록증 이미지·PDF의 진위를 확인하는 Node.js 라이브러리 | Check whether a resident register copy or alien registration card image or PDF is authentic.",
+  "keywords": [
+    "korean",
+    "korea",
+    "document-authenticity",
+    "id-verification",
+    "fake-document-detection",
+    "진위확인",
+    "등본진위",
+    "외국인등록증진위",
+    "서류위조확인",
+    "신분증진위",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/identi_card_image4?utm_source=npm&utm_medium=lib&utm_campaign=korean-document-authenticity",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-document-authenticity.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-document-authenticity/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
